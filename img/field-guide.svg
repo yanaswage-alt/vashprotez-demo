@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none" stroke="#103D33" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    svg > g {display:none}
+    svg > g:target {display:inline}
+    .paper{fill:#fffefa}.mint{fill:#b9e5d1}.green{fill:#007659}.ink{fill:#103d33}.gold{fill:#ffd06b}
+    .light{stroke:#fffefa}.fine{stroke-width:2}.air{stroke:none}.soft{fill:#e9f4e9}
+  </style>
+  <defs>
+    <g id="sun">
+      <circle cx="200" cy="116" r="95" class="soft air"/>
+      <path d="M66 207h259m-232 10h39m109 0h62" stroke="#6b9989" class="fine"/>
+    </g>
+    <g id="page">
+      <path d="M-65 -82H35l30 28V82H-65Z" class="paper"/>
+      <path d="M35 -82v28h30" class="mint"/>
+      <path d="M-43 -52h46m-46 17h56M-43 -3h83m-83 18h73m-73 18h80m-80 18h40" class="fine"/>
+    </g>
+    <g id="gleam"><path d="M0 -10V10M-10 0h20" stroke="#007659"/><circle cx="18" cy="-19" r="3" class="gold air"/></g>
+    <g id="leaf" class="green">
+      <path d="M0 0q-50-24-46-65Q-8-56 0 0Z"/>
+      <path d="M0 0q-12-72 27-93Q39-46 0 0Z" class="mint"/>
+      <path d="M0 0q22-56 59-42Q44-9 0 0Z" class="green"/>
+      <path d="M0 0l11-51" class="fine"/>
+      <path d="M-9-13l-21-31m47 29 23-19" class="fine light"/>
+    </g>
+  </defs>
+  <g id="folder">
+    <use href="#sun"/>
+    <path d="M84 67q-1-8 9-8h66l16 16h111q12 0 12 13l-2 117H105z" class="green"/>
+    <use href="#page" transform="translate(190 113) rotate(-13) scale(.93)"/>
+    <use href="#page" transform="translate(223 115) rotate(9)"/>
+    <path d="M105 206l13-83q2-9 13-9h178q12 0 10 11l-14 81z" class="gold"/>
+    <path d="M133 132h54m-58 10h33" class="fine"/>
+    <path d="M244 159a21 21 0 1 1 42 0a21 21 0 1 1-42 0" class="green"/>
+    <path d="m255 159 7 7 13-15" class="light"/>
+    <use href="#gleam" x="90" y="34"/>
+  </g>
+  <g id="payment">
+    <use href="#sun"/>
+    <use href="#page" transform="translate(165 113) rotate(-9)"/>
+    <g transform="translate(248 144) rotate(9)">
+      <rect x="-81" y="-49" width="162" height="100" rx="14" class="green"/>
+      <path d="M-80-21h160v16H-80z" class="ink"/>
+      <rect x="-62" y="7" width="27" height="20" rx="5" class="gold"/>
+      <path d="M-21 25H8m15 0h32" class="light fine"/>
+    </g>
+    <circle cx="127" cy="129" r="40" class="mint"/>
+    <path d="M99 158l-35 36q-5 8 3 12 5 3 10-2l34-36z" class="gold"/>
+    <circle cx="127" cy="129" r="32" class="paper"/>
+    <path d="m111 130 11 11 20-23" stroke="#007659" stroke-width="6"/>
+    <use href="#gleam" x="276" y="53"/>
+  </g>
+  <g id="travel">
+    <use href="#sun"/>
+    <circle cx="268" cy="80" r="47" class="gold air"/>
+    <path d="M60 167Q99 119 155 140T254 124T346 125V177H60Z" class="mint air"/>
+    <path d="M53 181h285m-240 9h43m-22 8h55m106-9h49" class="fine"/>
+    <path d="M97 39h114c27 0 49 10 70 35l37 48q18 26-11 38H97" class="paper"/>
+    <path d="M96 60h142q13 1 34 22l20 27H98z" class="green"/>
+    <path d="M117 66v37m58-37v37m54-37 16 37" class="light" stroke-width="7"/>
+    <path d="M98 134h177l18-12h25l5 13-46 11H98" class="gold"/>
+    <path d="M103 160h187m-170 0a14 14 0 0 0 28 0m102 0a14 14 0 0 0 28 0" class="ink"/>
+    <path d="M97 39h-19m5 21H60m28 26H45m40 30H54m37 28H70" class="fine"/>
+    <path d="M312 27c-17 0-27 21 0 49 27-28 17-49 0-49z" class="green"/>
+    <circle cx="312" cy="45" r="6" class="paper air"/>
+  </g>
+  <g id="service">
+    <use href="#sun"/>
+    <g transform="translate(190 118) rotate(-8)">
+      <rect x="-98" y="-63" width="196" height="137" rx="13" class="green"/>
+      <path d="M-42-63v-15q0-9 8-9h67q9 0 9 9v15" stroke-width="10"/>
+      <path d="M-98-10H98M-74 50h59" class="fine"/>
+      <rect x="-62" y="-19" rx="4" width="22" height="31" class="gold"/>
+      <rect x="41" y="-19" rx="4" width="22" height="31" class="gold"/>
+    </g>
+    <path d="M276 91c-29 1-44 24-34 46l-50 47q-14 21 12 26l55-51c27 10 53-11 48-40l-24 21-19-4-7-19z" class="paper"/>
+    <path d="M213 191l42-39" class="fine"/>
+    <use href="#gleam" x="307" y="52"/>
+  </g>
+  <g id="talk">
+    <use href="#sun"/>
+    <path d="M86 46h141q16 0 16 16v66q0 17-17 17h-88l-38 29v-29H86q-17 0-17-17V63q0-17 17-17Z" class="green"/>
+    <path d="M100 78h98m-98 17h68m-68 17h40" class="light"/>
+    <path d="M198 92h113q16 0 16 16v54q0 16-16 16h-9v28l-37-28h-67q-16 0-16-16v-54q0-16 16-16Z" class="paper"/>
+    <circle cx="255" cy="135" r="27" class="gold air"/>
+    <path d="m240 135 9 10 20-21" stroke-width="5"/>
+    <use href="#gleam" x="279" y="62"/>
+  </g>
+  <g id="stairs">
+    <use href="#sun"/>
+    <circle cx="251" cy="69" r="42" class="gold air"/>
+    <use href="#leaf" transform="translate(298 205) scale(.75)"/>
+    <path d="M91 206v-32h42v-32h42v-32h42V78h52v128z" class="paper"/>
+    <path d="M217 78h52v128H91v-12h42v-32h42v-32h42z" class="mint air"/>
+    <path d="M91 206h178V78M88 173h49m-7-31h49m-7-32h49m-7-32h55" />
+    <path d="M106 173v-54m91-10V49m45 29V29"/>
+    <path d="M76 141 222 29h36" stroke-width="10"/><path d="M76 141 222 29h36" stroke="#007659" stroke-width="5"/>
+  </g>
+  <g id="cup">
+    <use href="#sun"/>
+    <use href="#leaf" transform="translate(121 188) rotate(-15) scale(.86)"/>
+    <path d="M241 109h38c41 0 41 61-4 61h-31v-15h30c23 0 23-31 0-31h-30z" class="gold"/>
+    <path d="M132 91h132l-11 83q-4 23-27 23h-57q-23 0-27-23z" class="green"/>
+    <path d="M149 107h98m-92 11h29" class="fine light"/>
+    <path d="M108 194h183l-16 13H124z" class="paper"/>
+    <path d="M171 72q-15-13 0-26m28 25q-13-9 0-24t0-24m27 48q-12-10 0-25" stroke="#007659"/>
+    <use href="#gleam" x="292" y="62"/>
+  </g>
+  <g id="walk">
+    <use href="#sun"/>
+    <circle cx="177" cy="74" r="45" class="gold air"/>
+    <path d="M30 166q49-58 149-35t139-9l44 46-37 38H64z" class="mint air"/>
+    <path d="M151 206q13-28 62-44t-28-39q118 12 52 49-35 19-33 34" class="paper"/>
+    <path d="M109 145c-54 0-25-91 1-91s57 91-1 91zm177-19c-60 0-28-105-1-105s59 105 1 105z" class="green"/>
+    <path d="M110 160V98m0 29-11-11m11 0 13-12m163 47V60m0 29-16-16m16 30 18-21" />
+    <path d="M51 172h46m174-12h62M66 184h53" class="fine"/>
+  </g>
+  <g id="kite">
+    <use href="#sun"/>
+    <path d="M156 152Q90 126 80 165t74 27 101 14" stroke="#007659"/>
+    <path d="m114 143-7-13-1 24 11-11 13 10-2-26zM142 193l-13-11v20l13-9 11 12v-25Z" class="gold"/>
+    <path d="M156 152l-5-95 92-36 37 78z" class="paper"/>
+    <path d="m156 152 58-74-63-21zm58-74 29-57 37 78z" class="green"/>
+    <path d="m156 152 58-74 66 21z" class="gold"/>
+    <use href="#gleam" x="302" y="52"/>
+  </g>
+  <g id="calendar">
+    <use href="#sun"/>
+    <rect x="96" y="54" width="205" height="150" rx="12" class="mint"/>
+    <rect x="90" y="47" width="205" height="150" rx="12" class="paper"/>
+    <path d="M90 90V57q0-10 12-10h182q11 0 11 10v33Z" class="green"/>
+    <path d="M132 35v28m58-28v28m58-28v28" stroke-width="9"/>
+    <path d="M121 119h16m28 0h16m28 0h16m28 0h16m-148 32h16m28 0h16" stroke-width="8" stroke="#9ccbb9"/>
+    <circle cx="249" cy="163" r="41" class="gold"/>
+    <path d="m231 163 13 13 24-26" stroke-width="6"/>
+  </g>
+</svg>
